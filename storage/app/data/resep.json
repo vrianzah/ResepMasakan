@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "nama": "Nasi Goreng Spesial",
+        "kategori": "Makanan Utama",
+        "deskripsi": "Nasi goreng sederhana dengan telur dan sayuran.",
+        "bahan": [
+            "2 piring nasi putih",
+            "2 butir telur",
+            "2 siung bawang putih",
+            "Kecap manis secukupnya",
+            "Garam secukupnya"
+        ],
+        "langkah": [
+            "Haluskan bawang putih.",
+            "Tumis bawang hingga harum.",
+            "Masukkan telur dan orak-arik.",
+            "Masukkan nasi, kecap, dan garam.",
+            "Aduk hingga matang dan sajikan."
+        ],
+        "waktu_menit": 20,
+        "porsi": 2
+    },
+    {
+        "id": 2,
+        "nama": "Soto Ayam",
+        "kategori": "Sup",
+        "deskripsi": "Soto ayam berkuah gurih dengan bumbu rempah.",
+        "bahan": [
+            "250 gram ayam",
+            "1 liter air",
+            "2 siung bawang putih",
+            "3 siung bawang merah",
+            "Garam dan merica secukupnya"
+        ],
+        "langkah": [
+            "Rebus ayam hingga matang.",
+            "Haluskan dan tumis bumbu.",
+            "Masukkan bumbu ke dalam kuah.",
+            "Suwir ayam dan masukkan kembali.",
+            "Sajikan selagi hangat."
+        ],
+        "waktu_menit": 45,
+        "porsi": 4
+    }
+]
