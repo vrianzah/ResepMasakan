@@ -42,5 +42,213 @@
         ],
         "waktu_menit": 45,
         "porsi": 4
+    },
+    {
+        "id": 3,
+        "nama": "Ayam Bakar Madu",
+        "kategori": "Makanan Utama",
+        "deskripsi": "Ayam bakar dengan bumbu madu yang manis dan gurih.",
+        "bahan": [
+            "500 gram ayam",
+            "3 sendok makan madu",
+            "2 siung bawang putih",
+            "Kecap manis secukupnya",
+            "Garam secukupnya"
+        ],
+        "langkah": [
+            "Bersihkan ayam terlebih dahulu.",
+            "Haluskan bawang putih.",
+            "Campurkan bumbu dengan madu.",
+            "Lumuri ayam dengan bumbu.",
+            "Bakar ayam hingga matang."
+        ],
+        "waktu_menit": 40,
+        "porsi": 3
+    },
+    {
+        "id": 4,
+        "nama": "Rendang Daging",
+        "kategori": "Makanan Utama",
+        "deskripsi": "Olahan daging sapi dengan bumbu rempah khas Minangkabau yang kaya rasa.",
+        "bahan": [
+            "500 gram daging sapi",
+            "500 ml santan",
+            "5 siung bawang merah",
+            "3 siung bawang putih",
+            "5 buah cabai merah",
+            "2 batang serai",
+            "2 lembar daun jeruk",
+            "Garam secukupnya"
+        ],
+        "langkah": [
+            "Potong daging sapi sesuai ukuran.",
+            "Haluskan bawang dan cabai.",
+            "Tumis bumbu hingga harum.",
+            "Masukkan santan dan daging sapi.",
+            "Masak dengan api kecil sambil diaduk.",
+            "Masak hingga daging empuk dan bumbu mengering."
+        ],
+        "waktu_menit": 120,
+        "porsi": 4
+    },
+    {
+        "id": 5,
+        "nama": "Mie Goreng Jawa",
+        "kategori": "Makanan Utama",
+        "deskripsi": "Mie goreng khas Jawa dengan bumbu gurih, telur, dan sayuran.",
+        "bahan": [
+            "200 gram mie telur",
+            "1 butir telur",
+            "2 siung bawang putih",
+            "3 siung bawang merah",
+            "1 batang daun bawang",
+            "50 gram kol",
+            "2 sendok makan kecap manis",
+            "Garam dan merica secukupnya"
+        ],
+        "langkah": [
+            "Rebus mie hingga matang lalu tiriskan.",
+            "Haluskan bawang merah dan bawang putih.",
+            "Tumis bumbu hingga harum.",
+            "Masukkan telur dan orak-arik.",
+            "Masukkan mie, kol, dan daun bawang.",
+            "Tambahkan kecap, garam, dan merica.",
+            "Aduk hingga matang lalu sajikan."
+        ],
+        "waktu_menit": 25,
+        "porsi": 2
+    },
+    {
+        "id": 6,
+        "nama": "Perkedel Kentang",
+        "kategori": "Lauk",
+        "deskripsi": "Olahan kentang goreng yang dihaluskan dan dibentuk menjadi perkedel gurih.",
+        "bahan": [
+            "500 gram kentang",
+            "2 siung bawang putih",
+            "2 siung bawang merah",
+            "1 batang daun seledri",
+            "1 butir telur",
+            "Garam secukupnya",
+            "Merica secukupnya",
+            "Minyak untuk menggoreng"
+        ],
+        "langkah": [
+            "Kupas dan potong kentang.",
+            "Goreng kentang hingga matang.",
+            "Haluskan kentang bersama bawang.",
+            "Tambahkan seledri, garam, dan merica.",
+            "Bentuk adonan menjadi bulatan pipih.",
+            "Celupkan ke dalam telur kocok.",
+            "Goreng hingga berwarna keemasan."
+        ],
+        "waktu_menit": 35,
+        "porsi": 4
+    },
+    {
+        "id": 7,
+        "nama": "Capcay Sayur",
+        "kategori": "Sayuran",
+        "deskripsi": "Hidangan sayuran beragam yang dimasak dengan bumbu sederhana dan gurih.",
+        "bahan": [
+            "1 buah wortel",
+            "100 gram brokoli",
+            "100 gram kembang kol",
+            "50 gram sawi",
+            "2 siung bawang putih",
+            "1 sendok makan saus tiram",
+            "150 ml air",
+            "Garam dan merica secukupnya"
+        ],
+        "langkah": [
+            "Cuci dan potong semua sayuran.",
+            "Cincang bawang putih.",
+            "Tumis bawang putih hingga harum.",
+            "Masukkan wortel, brokoli, dan kembang kol.",
+            "Tambahkan air dan saus tiram.",
+            "Masukkan sawi, garam, dan merica.",
+            "Masak hingga sayuran matang."
+        ],
+        "waktu_menit": 25,
+        "porsi": 3
+    },
+    {
+        "id": 8,
+        "nama": "Ikan Bakar",
+        "kategori": "Makanan Utama",
+        "deskripsi": "Ikan bakar berbumbu rempah dengan rasa gurih dan aroma khas.",
+        "bahan": [
+            "1 ekor ikan ukuran sedang",
+            "2 siung bawang putih",
+            "3 siung bawang merah",
+            "2 sendok makan kecap manis",
+            "1 buah jeruk nipis",
+            "1 sendok teh ketumbar",
+            "Garam secukupnya"
+        ],
+        "langkah": [
+            "Bersihkan ikan dan lumuri dengan jeruk nipis.",
+            "Haluskan bawang putih, bawang merah, dan ketumbar.",
+            "Campurkan bumbu dengan kecap dan garam.",
+            "Lumuri ikan dengan bumbu.",
+            "Diamkan selama 15 menit.",
+            "Bakar ikan sambil sesekali diolesi bumbu.",
+            "Angkat setelah ikan matang."
+        ],
+        "waktu_menit": 40,
+        "porsi": 2
+    },
+    {
+        "id": 9,
+        "nama": "Tumis Kangkung",
+        "kategori": "Sayuran",
+        "deskripsi": "Tumis kangkung sederhana dengan bawang putih dan cabai yang menggugah selera.",
+        "bahan": [
+            "2 ikat kangkung",
+            "3 siung bawang putih",
+            "2 siung bawang merah",
+            "3 buah cabai merah",
+            "1 sendok makan saus tiram",
+            "100 ml air",
+            "Garam secukupnya",
+            "Minyak untuk menumis"
+        ],
+        "langkah": [
+            "Petik dan cuci kangkung hingga bersih.",
+            "Iris bawang dan cabai.",
+            "Panaskan minyak.",
+            "Tumis bawang dan cabai hingga harum.",
+            "Masukkan kangkung dan air.",
+            "Tambahkan saus tiram dan garam.",
+            "Aduk hingga kangkung layu dan matang."
+        ],
+        "waktu_menit": 15,
+        "porsi": 3
+    },
+    {
+        "id": 10,
+        "nama": "Pisang Goreng",
+        "kategori": "Camilan",
+        "deskripsi": "Camilan pisang berbalut adonan tepung yang digoreng hingga renyah.",
+        "bahan": [
+            "5 buah pisang kepok",
+            "150 gram tepung terigu",
+            "2 sendok makan gula pasir",
+            "1 sendok makan tepung beras",
+            "100 ml air",
+            "Sejumput garam",
+            "Minyak untuk menggoreng"
+        ],
+        "langkah": [
+            "Kupas pisang dan belah sesuai selera.",
+            "Campurkan tepung terigu, tepung beras, gula, dan garam.",
+            "Tambahkan air sedikit demi sedikit.",
+            "Aduk hingga menjadi adonan.",
+            "Celupkan pisang ke dalam adonan.",
+            "Goreng hingga berwarna keemasan.",
+            "Angkat dan tiriskan."
+        ],
+        "waktu_menit": 20,
+        "porsi": 5
     }
 ]
